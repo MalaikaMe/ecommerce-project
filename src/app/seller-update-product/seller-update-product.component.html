@@ -1,0 +1,20 @@
+<div class="update-product" *ngIf="productData">
+    <h1>Update Product</h1>
+    <p>{{ updateMessage }}</p>
+    <form  #productform="ngForm"  (ngSubmit)="submit(productData)">
+        <input type="text" placeholder="Product Name" [(ngModel)]="productData.name" name="ProductName">
+        <input type="text" placeholder="Product Category" [(ngModel)]="productData.category" name="productCategory">
+        <input type="text" placeholder="Product Description" [(ngModel)]="productData.description" name="productDescription">
+        <input type="number" placeholder="Product Price" [(ngModel)]="productData.price" name="productPrice">
+        <input type="text" placeholder="Product Image URL" [(ngModel)]="productData.image" name="productImage">
+        <select [(ngModel)]="productData.color" name="productColor">
+            <option value="Black">Black</option>
+            <option value="White">White</option>
+            <option value="Red">Red</option>
+            <option value="Blue">Blue</option>
+            <option value="Green">Green</option>
+        </select>
+        <button type="submit">Update Product</button>
+    </form>
+</div>
+

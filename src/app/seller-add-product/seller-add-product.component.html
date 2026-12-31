@@ -1,0 +1,20 @@
+<div class="add-product">
+    <h1>Add Product</h1>
+    <p *ngIf="productMessage" class="message-p">{{ productMessage }}</p>
+    <form #productForm="ngForm" (ngSubmit)="addProduct
+    (productForm.value)">
+        <input type="text" placeholder="Product Name" 
+        name="name" ngModel>
+        <input type="text" placeholder="Product Category" 
+         name="category" ngModel>
+        <input type="text" placeholder="Product Description" 
+         name="description" ngModel>
+        <input type="number" placeholder="Product Price" 
+         name="price" ngModel>
+        <input type="text" placeholder="Product Image URL"
+          name="image" ngModel>
+        <input type="text" placeholder="Product Color" 
+         name="color" ngModel>
+        <button type="submit">Add Product</button>
+    </form>
+</div>

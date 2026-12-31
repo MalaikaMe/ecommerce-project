@@ -1,0 +1,40 @@
+<div class="seller-home">
+    <h1>Product list</h1>
+    <p class="messages-p">{{ messageshow }}</p>
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Price</th>
+                <th>Description</th>
+                <th>Category</th>
+                <th>Image</th>
+                <th>Color</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr *ngFor="let product of productitem">
+                <td>{{ product.name }}</td>
+                <td>{{ product.price }}</td>
+                <td>{{ product.description }}</td>
+                <td>{{ product.category }}</td>
+                <td><img src="{{ product.image }}" 
+                    width="100" /></td>
+                <td>{{ product.color }}</td>
+                <td >
+                    <fa-icon [icon]="deleteIcon"
+                     (click)="deleteProduct(product.id)">
+                    </fa-icon>
+                    <a [routerLink]="['/update-product',
+                     product.id]">
+                        <fa-icon [icon]="editIcon">
+                        </fa-icon>
+                    </a>
+                </td>
+            </tr>   
+            
+        </tbody>
+    </table>
+</div>
+

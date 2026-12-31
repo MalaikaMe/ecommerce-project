@@ -1,0 +1,41 @@
+<div class="user-auth">
+    <div class="signup" *ngIf="!showLoginForm">
+    <h1>
+        User Signup
+   </h1>
+    <form #UserSignup="ngForm" class="common-form"
+    (ngSubmit)="Signup(UserSignup.value)">
+    <input class="input-form" type="text" placeholder="Enter Name" name="name" ngModel/>
+    <input class="input-form" type="email" placeholder="Enter Email" name="email" ngModel/>
+    <input class="input-form" type="password" placeholder="Enter Password" name="password" ngModel/>
+    <button class="button-form">Signup</button>
+    <a (click)="showLogin()">Already Have Account?Click To Login</a>
+    </form>
+</div>
+<div class="login" *ngIf="showLoginForm">
+    <h1>
+        User Login
+   </h1>
+   <p class="isError">{{ loginError }}</p>
+
+    <form #UserLogin="ngForm" class="common-form"
+    (ngSubmit)="Login(UserLogin.value)">
+    <input class="input-form" type="email" 
+    placeholder="Enter Email" name="email" ngModel 
+    #email="ngModel" required email/>
+    <p class="invalid-input"><span *ngIf="email.invalid && 
+        email.touched">
+        Please Enter Valid Email</span></p>
+    <input class="input-form" type="password"
+     placeholder="Enter Password" name="password" ngModel #password="ngModel" 
+     minlength="2"
+     maxlength="20"
+     required/>
+     <p class="invalid-input"><span *ngIf="password.invalid
+         && password.touched">
+        Please Enter Valid Password</span></p>
+    <button [disabled]="UserLogin.invalid" class="button-form">Login</button>
+   <a (click)="showSignup()">Don't Have Account Click To Signup</a>
+    </form>
+</div>
+</div>

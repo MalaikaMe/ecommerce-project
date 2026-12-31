@@ -1,0 +1,125 @@
+
+/* Main Cart Page */
+h1.text-center {
+    text-align: center;
+    margin: 30px 0;
+    font-size: 32px;
+    font-weight: bold;
+    color: #222;
+}
+
+/* Main Layout */
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Product Section */
+.col-md-8 {
+    flex: 2;
+    min-width: 300px;
+}
+
+/* Product Card */
+.col-md-8 > div > div {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.10);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Product Image */
+.col-md-8 img {
+    width: 180px;
+    height: 160px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+/* Product Name */
+.col-md-8 h3 {
+    color: #222;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Product Details */
+.col-md-8 p {
+    font-size: 16px;
+    color: #555;
+    margin: 5px 0;
+}
+
+/* Summary Section */
+.col-sm-4 {
+    flex: 1;
+    min-width: 250px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+    height: fit-content;
+}
+
+/* Summary Heading */
+.col-sm-4 h1 {
+    font-size: 25px;
+    color: #222;
+    margin-bottom: 20px;
+}
+
+/* Summary List */
+.col-sm-4 ul {
+    padding-left: 0;
+    list-style: none;
+}
+
+.col-sm-4 li {
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+    color: #555;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* Remove Button */
+.btn-danger {
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.btn-danger:hover {
+    background: #b02a37;
+    transform: scale(1.03);
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .row {
+        flex-direction: column;
+    }
+
+    .col-md-8,
+    .col-sm-4 {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .col-md-8 img {
+        width: 140px;
+        height: 130px;
+    }
+}
+

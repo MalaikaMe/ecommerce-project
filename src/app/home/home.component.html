@@ -1,0 +1,42 @@
+<ngb-carousel *ngIf="popularproducts.length > 0" [interval]="3000" [wrap]="true" [keyboard]="true"
+	[pauseOnHover]="true">
+	<ng-template ngbSlide *ngFor="let product of
+	 popularproducts">
+	 <p>{{product.id}}</p>
+		<div class="picsum-img-wrapper">
+			 <a [routerLink]="['/product-detail', product.id]">
+        <img [src]="product.image" alt="Product" />
+      </a>
+		</div>
+		<div class="carousel-caption">
+			<h3>{{ product.name }}</h3>
+			<p>{{ product.description }}</p>
+		</div>
+	</ng-template>
+</ngb-carousel>
+<div class="product-list-wrapper">
+	<h1>Trendy Products</h1>
+
+	<div class="rows">
+		<div class="col-sm-3" *ngFor="let product of trendyproducts">
+			<div>
+				<img src="{{ product.image }}" alt="Product 1" />
+			</div>
+			<div class="product-item">
+				<div class="name">{{product.name}}</div>
+				<div>
+					<h6>Price:{{product.price}}</h6>
+				</div>
+				<div>
+					<h6>Color:{{product.color}}</h6>
+				</div>
+				<div>
+					<a href="#" class="btn btn-primary">Add to Cart</a>
+					<a href="#" class="btn btn-secondary">View Details</a>
+				</div>
+			</div>
+		</div>
+		
+			
+	</div>
+</div>

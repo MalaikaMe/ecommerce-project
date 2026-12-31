@@ -1,0 +1,88 @@
+.user-auth {
+  width: 100%;
+  min-height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f5f7fa;
+  padding: 40px 15px;
+}
+
+.signup,
+.login {
+  width: 400px;
+  background: white;
+  padding: 35px;
+  border-radius: 10px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.12);
+}
+
+.user-auth h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #222;
+  font-size: 28px;
+}
+
+.common-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.input-form {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.input-form:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.2);
+}
+
+.button-form {
+  width: 100%;
+  padding: 13px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.button-form:hover {
+  background: #0056b3;
+}
+
+.common-form a {
+  text-align: center;
+  color: #007bff;
+  cursor: pointer;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.common-form a:hover {
+  text-decoration: underline;
+}
+
+/* Mobile Responsive */
+@media (max-width: 500px) {
+  .signup,
+  .login {
+    width: 100%;
+    padding: 25px;
+  }
+
+  .user-auth {
+    padding: 20px 15px;
+  }
+}

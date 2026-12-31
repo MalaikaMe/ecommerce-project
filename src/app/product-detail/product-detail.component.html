@@ -1,0 +1,43 @@
+
+<div class="row-product-detail">
+
+    <div class="col-sm-6">
+
+        <img [src]="detailproduct?.image" alt="">
+
+    </div>
+
+    <div class="col-sm-6">
+
+        <div class="detail">
+
+            <h6>{{detailproduct?.name}}</h6>
+
+            <h6>Price: {{detailproduct?.price}}</h6>
+
+            <div class="product-color" [style.background-color]="detailproduct?.color">
+                {{detailproduct?.color}}
+            </div>
+
+            <h6>Category: {{detailproduct?.category}}</h6>
+
+            <h6>Description: {{detailproduct?.description}}</h6>
+
+            <button class="button-form" *ngIf="!removecart && detailproduct"
+             (click)="Addtocart(detailproduct)">Add to Cart</button>
+            <button class="button-form" *ngIf="removecart && detailproduct"            (click)="Removecart(detailproduct.id)">Remove to Cart</button>
+            <button class="button-form">Buy Now</button>
+
+            <div>
+                <button (click)="ProductHandle('min')">-</button>
+
+                <input type="text" [value]="Productquantity" readonly>
+
+                <button (click)="ProductHandle('max')">+</button>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
